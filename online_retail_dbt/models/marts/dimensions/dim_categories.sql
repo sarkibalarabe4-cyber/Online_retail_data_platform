@@ -1,0 +1,9 @@
+{{ config(materialized='table', schema='marts') }}
+
+SELECT
+    category_id,
+    category_name,
+    description,
+    created_at,
+    updated_at
+FROM {{ ref('stg_categories') }}

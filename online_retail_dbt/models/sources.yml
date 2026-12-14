@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: retail
+    schema: staging
+    tables:
+      - name: categories
+        identifier: stg_categories
+      - name: products
+        identifier: stg_products
+      - name: customers
+        identifier: stg_customers
+      - name: addresses
+        identifier: stg_addresses
+      - name: orders
+        identifier: stg_orders
+      - name: order_items
+        identifier: stg_order_items
+      - name: payments
+        identifier: stg_payments
